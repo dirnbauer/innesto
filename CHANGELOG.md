@@ -5,6 +5,15 @@ All notable changes to this project are documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## 2.3.4 — 2026-10-24
+
+### Changed
+
+- Refresh compatible Composer development tools and dependency audit coverage.
+- Add one local test entry point with explicit PHP-version validation and the existing quality checks.
+- Pin current CI action releases and patched MariaDB images; require PHP 8.4 and 8.5 checks.
+- Make the coding-standard CI check read-only; keep the explicit fixer available.
+
 ## [Unreleased]
 
 ## [2.3.3] - 2026-09-26
