@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="2.0" xmlns="urn:oasis:names:tc:xliff:document:2.0" srcLang="en" trgLang="de">
+  <file id="orbiting-circles">
+    <unit id="title">
+      <segment state="final">
+        <source>Orbiting Circles</source>
+        <target>Kreisende Orbits</target>
+      </segment>
+    </unit>
+    <unit id="description">
+      <segment state="final">
+        <source>Circles of short text orbiting along a circular path — grafted from the Magic UI orbiting-circles registry component.</source>
+        <target>Kurze Texte, die auf einer Kreisbahn kreisen — übernommen aus der Magic-UI-Registry-Komponente orbiting-circles.</target>
+      </segment>
+    </unit>
+  </file>
+</xliff>

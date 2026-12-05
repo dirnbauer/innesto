@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="2.0" xmlns="urn:oasis:names:tc:xliff:document:2.0" srcLang="en" trgLang="de">
+  <file id="terminal">
+    <unit id="title">
+      <segment state="final">
+        <source>Terminal</source>
+        <target>Terminal</target>
+      </segment>
+    </unit>
+    <unit id="description">
+      <segment state="final">
+        <source>An animated terminal that types out commands and output line by line — grafted from the Magic UI terminal registry component.</source>
+        <target>Ein animiertes Terminal, das Befehle und Ausgaben Zeile für Zeile tippt — übernommen aus der Magic-UI-Registry-Komponente terminal.</target>
+      </segment>
+    </unit>
+  </file>
+</xliff>

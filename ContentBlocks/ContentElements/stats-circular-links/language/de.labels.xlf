@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="2.0" xmlns="urn:oasis:names:tc:xliff:document:2.0" srcLang="en" trgLang="de">
+  <file id="stats-circular-links">
+    <unit id="title">
+      <segment state="final">
+        <source>Stats with Circular Progress and Links</source>
+        <target>Kennzahlen mit Kreisfortschritt und Links</target>
+      </segment>
+    </unit>
+    <unit id="description">
+      <segment state="final">
+        <source>Stat cards pairing a circular progress ring with current/target figures and a footer link — grafted from the blocks.so stats-08 registry component.</source>
+        <target>Kennzahlkarten mit Fortschrittsring, Ist- und Zielwerten und einem Link in der Fußzeile — übernommen aus der blocks.so-Registry-Komponente stats-08.</target>
+      </segment>
+    </unit>
+  </file>
+</xliff>

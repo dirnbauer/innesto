@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="2.0" xmlns="urn:oasis:names:tc:xliff:document:2.0" srcLang="en" trgLang="de">
+  <file id="stats-status">
+    <unit id="title">
+      <segment state="final">
+        <source>Stats with Status</source>
+        <target>Kennzahlen mit Status</target>
+      </segment>
+    </unit>
+    <unit id="description">
+      <segment state="final">
+        <source>A responsive grid of stat cards pairing a key figure with goal progress and a color-coded status indicator — grafted from the blocks.so stats-06 registry component.</source>
+        <target>Ein responsives Raster aus Kennzahlkarten mit Kennwert, Zielfortschritt und farbcodiertem Statusindikator — übernommen aus der blocks.so-Registry-Komponente stats-06.</target>
+      </segment>
+    </unit>
+  </file>
+</xliff>

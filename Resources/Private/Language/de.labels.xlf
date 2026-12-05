@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="2.0" xmlns="urn:oasis:names:tc:xliff:document:2.0" srcLang="en" trgLang="de">
+  <file id="innesto">
+    <unit id="contentElementGroup.components">
+      <segment state="final">
+        <source>Components</source>
+        <target>Komponenten</target>
+      </segment>
+    </unit>
+    <unit id="contentElementGroup.magicUi">
+      <segment state="final">
+        <source>Magic UI</source>
+        <target>Magic UI</target>
+      </segment>
+    </unit>
+    <unit id="contentElementGroup.caseStudies">
+      <segment state="final">
+        <source>Case Studies</source>
+        <target>Fallstudien</target>
+      </segment>
+    </unit>
+    <unit id="contentElementGroup.stats">
+      <segment state="final">
+        <source>Stats</source>
+        <target>Kennzahlen</target>
+      </segment>
+    </unit>
+    <unit id="action.learnMore">
+      <segment state="final">
+        <source>Learn more</source>
+        <target>Mehr erfahren</target>
+      </segment>
+    </unit>
+    <unit id="action.viewMore">
+      <segment state="final">
+        <source>View more</source>
+        <target>Mehr anzeigen</target>
+      </segment>
+    </unit>
+    <unit id="status.observe">
+      <segment state="final">
+        <source>Observe</source>
+        <target>Beobachten</target>
+      </segment>
+    </unit>
+    <unit id="status.critical">
+      <segment state="final">
+        <source>Critical</source>
+        <target>Kritisch</target>
+      </segment>
+    </unit>
+    <unit id="status.withinTarget">
+      <segment state="final">
+        <source>Within target</source>
+        <target>Im Zielbereich</target>
+      </segment>
+    </unit>
+    <unit id="usage.ofLimit">
+      <segment state="final">
+        <source>%1$s of %2$s</source>
+        <target>%1$s von %2$s</target>
+      </segment>
+    </unit>
+    <unit id="usage.percentUsed">
+      <segment state="final">
+        <source>%1$s%% used</source>
+        <target>%1$s%% genutzt</target>
+      </segment>
+    </unit>
+    <unit id="caseStudies.logoAlt">
+      <segment state="final">
+        <source>Company logo</source>
+        <target>Firmenlogo</target>
+      </segment>
+    </unit>
+    <unit id="marquee.aria">
+      <segment state="final">
+        <source>Marquee</source>
+        <target>Laufband</target>
+      </segment>
+    </unit>
+    <unit id="orbitingCircles.aria">
+      <segment state="final">
+        <source>Orbiting circles</source>
+        <target>Kreisende Orbits</target>
+      </segment>
+    </unit>
+    <unit id="terminal.aria">
+      <segment state="final">
+        <source>Terminal</source>
+        <target>Terminal</target>
+      </segment>
+    </unit>
+  </file>
+</xliff>

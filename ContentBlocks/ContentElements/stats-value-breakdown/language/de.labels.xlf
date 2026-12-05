@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="2.0" xmlns="urn:oasis:names:tc:xliff:document:2.0" srcLang="en" trgLang="de">
+  <file id="stats-value-breakdown">
+    <unit id="title">
+      <segment state="final">
+        <source>Stats with Value Breakdown</source>
+        <target>Kennzahlen mit Wertaufschlüsselung</target>
+      </segment>
+    </unit>
+    <unit id="description">
+      <segment state="final">
+        <source>A compact value breakdown list pairing labelled amounts with change badges — grafted from the blocks.so stats-15 registry component.</source>
+        <target>Eine kompakte Aufschlüsselung beschrifteter Beträge mit Veränderungs-Badges — übernommen aus der blocks.so-Registry-Komponente stats-15.</target>
+      </segment>
+    </unit>
+  </file>
+</xliff>

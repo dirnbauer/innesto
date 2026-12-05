@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="2.0" xmlns="urn:oasis:names:tc:xliff:document:2.0" srcLang="en" trgLang="de">
+  <file id="stats-usage-dashboard">
+    <unit id="title">
+      <segment state="final">
+        <source>Stats Usage Dashboard</source>
+        <target>Nutzungs-Dashboard</target>
+      </segment>
+    </unit>
+    <unit id="description">
+      <segment state="final">
+        <source>Usage dashboard card listing metered resources, each row pairing a donut progress ring with current value and limit — grafted from the blocks.so stats-12 registry component.</source>
+        <target>Nutzungs-Dashboard mit verbrauchsabhängigen Ressourcen, jede Zeile mit Donut-Fortschrittsring, aktuellem Wert und Limit — übernommen aus der blocks.so-Registry-Komponente stats-12.</target>
+      </segment>
+    </unit>
+  </file>
+</xliff>

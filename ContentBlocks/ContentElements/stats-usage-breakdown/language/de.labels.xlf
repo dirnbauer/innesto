@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="2.0" xmlns="urn:oasis:names:tc:xliff:document:2.0" srcLang="en" trgLang="de">
+  <file id="stats-usage-breakdown">
+    <unit id="title">
+      <segment state="final">
+        <source>Stats with Usage Breakdown</source>
+        <target>Kennzahlen mit Nutzungsaufschlüsselung</target>
+      </segment>
+    </unit>
+    <unit id="description">
+      <segment state="final">
+        <source>A usage summary card with a total, a stacked breakdown bar and a color-coded legend — grafted from the blocks.so stats-14 registry component.</source>
+        <target>Eine Nutzungskarte mit Gesamtwert, gestapeltem Aufschlüsselungsbalken und farbcodierter Legende — übernommen aus der blocks.so-Registry-Komponente stats-14.</target>
+      </segment>
+    </unit>
+  </file>
+</xliff>

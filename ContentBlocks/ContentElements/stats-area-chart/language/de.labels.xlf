@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="2.0" xmlns="urn:oasis:names:tc:xliff:document:2.0" srcLang="en" trgLang="de">
+  <file id="stats-area-chart">
+    <unit id="title">
+      <segment state="final">
+        <source>Stats with Area Chart</source>
+        <target>Kennzahlen mit Flächendiagramm</target>
+      </segment>
+    </unit>
+    <unit id="description">
+      <segment state="final">
+        <source>Stat tiles pairing a value, absolute change and percentage delta with a compact area sparkline drawn from editor-entered data points — grafted from the blocks.so stats-10 registry component.</source>
+        <target>Kennzahlkacheln mit Wert, absoluter Veränderung und prozentualer Abweichung samt kompaktem Flächen-Sparkline aus redaktionell erfassten Datenpunkten — übernommen aus der blocks.so-Registry-Komponente stats-10.</target>
+      </segment>
+    </unit>
+  </file>
+</xliff>

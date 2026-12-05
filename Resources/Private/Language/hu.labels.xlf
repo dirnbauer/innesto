@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="2.0" xmlns="urn:oasis:names:tc:xliff:document:2.0" srcLang="en" trgLang="hu">
+  <file id="innesto">
+    <unit id="contentElementGroup.components">
+      <segment state="final">
+        <source>Components</source>
+        <target>Komponensek</target>
+      </segment>
+    </unit>
+    <unit id="contentElementGroup.magicUi">
+      <segment state="final">
+        <source>Magic UI</source>
+        <target>Magic UI</target>
+      </segment>
+    </unit>
+    <unit id="contentElementGroup.caseStudies">
+      <segment state="final">
+        <source>Case Studies</source>
+        <target>Esettanulmányok</target>
+      </segment>
+    </unit>
+    <unit id="contentElementGroup.stats">
+      <segment state="final">
+        <source>Stats</source>
+        <target>Statisztikák</target>
+      </segment>
+    </unit>
+    <unit id="action.learnMore">
+      <segment state="final">
+        <source>Learn more</source>
+        <target>Tudjon meg többet</target>
+      </segment>
+    </unit>
+    <unit id="action.viewMore">
+      <segment state="final">
+        <source>View more</source>
+        <target>Továbbiak</target>
+      </segment>
+    </unit>
+    <unit id="status.observe">
+      <segment state="final">
+        <source>Observe</source>
+        <target>Figyelendő</target>
+      </segment>
+    </unit>
+    <unit id="status.critical">
+      <segment state="final">
+        <source>Critical</source>
+        <target>Kritikus</target>
+      </segment>
+    </unit>
+    <unit id="status.withinTarget">
+      <segment state="final">
+        <source>Within target</source>
+        <target>Célon belül</target>
+      </segment>
+    </unit>
+    <unit id="usage.ofLimit">
+      <segment state="final">
+        <source>%1$s of %2$s</source>
+        <target>%1$s / %2$s</target>
+      </segment>
+    </unit>
+    <unit id="usage.percentUsed">
+      <segment state="final">
+        <source>%1$s%% used</source>
+        <target>%1$s%% felhasználva</target>
+      </segment>
+    </unit>
+    <unit id="caseStudies.logoAlt">
+      <segment state="final">
+        <source>Company logo</source>
+        <target>Céglogó</target>
+      </segment>
+    </unit>
+    <unit id="marquee.aria">
+      <segment state="final">
+        <source>Marquee</source>
+        <target>Futószalag</target>
+      </segment>
+    </unit>
+    <unit id="orbitingCircles.aria">
+      <segment state="final">
+        <source>Orbiting circles</source>
+        <target>Keringő körök</target>
+      </segment>
+    </unit>
+    <unit id="terminal.aria">
+      <segment state="final">
+        <source>Terminal</source>
+        <target>Terminál</target>
+      </segment>
+    </unit>
+  </file>
+</xliff>

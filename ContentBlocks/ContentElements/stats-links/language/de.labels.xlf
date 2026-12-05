@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="2.0" xmlns="urn:oasis:names:tc:xliff:document:2.0" srcLang="en" trgLang="de">
+  <file id="stats-links">
+    <unit id="title">
+      <segment state="final">
+        <source>Stats with Links</source>
+        <target>Kennzahlen mit Links</target>
+      </segment>
+    </unit>
+    <unit id="description">
+      <segment state="final">
+        <source>Key metric cards showing a stat name, value and trend change with a footer link on every card — grafted from the blocks.so stats-05 registry component.</source>
+        <target>Kennzahlkarten mit Name, Wert und Trendveränderung sowie einem Link in der Fußzeile jeder Karte — übernommen aus der blocks.so-Registry-Komponente stats-05.</target>
+      </segment>
+    </unit>
+  </file>
+</xliff>

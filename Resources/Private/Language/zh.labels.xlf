@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="2.0" xmlns="urn:oasis:names:tc:xliff:document:2.0" srcLang="en" trgLang="zh">
+  <file id="innesto">
+    <unit id="contentElementGroup.components">
+      <segment state="final">
+        <source>Components</source>
+        <target>组件</target>
+      </segment>
+    </unit>
+    <unit id="contentElementGroup.magicUi">
+      <segment state="final">
+        <source>Magic UI</source>
+        <target>Magic UI</target>
+      </segment>
+    </unit>
+    <unit id="contentElementGroup.caseStudies">
+      <segment state="final">
+        <source>Case Studies</source>
+        <target>案例研究</target>
+      </segment>
+    </unit>
+    <unit id="contentElementGroup.stats">
+      <segment state="final">
+        <source>Stats</source>
+        <target>统计数据</target>
+      </segment>
+    </unit>
+    <unit id="action.learnMore">
+      <segment state="final">
+        <source>Learn more</source>
+        <target>了解更多</target>
+      </segment>
+    </unit>
+    <unit id="action.viewMore">
+      <segment state="final">
+        <source>View more</source>
+        <target>查看更多</target>
+      </segment>
+    </unit>
+    <unit id="status.observe">
+      <segment state="final">
+        <source>Observe</source>
+        <target>观察</target>
+      </segment>
+    </unit>
+    <unit id="status.critical">
+      <segment state="final">
+        <source>Critical</source>
+        <target>严重</target>
+      </segment>
+    </unit>
+    <unit id="status.withinTarget">
+      <segment state="final">
+        <source>Within target</source>
+        <target>在目标范围内</target>
+      </segment>
+    </unit>
+    <unit id="usage.ofLimit">
+      <segment state="final">
+        <source>%1$s of %2$s</source>
+        <target>%1$s / %2$s</target>
+      </segment>
+    </unit>
+    <unit id="usage.percentUsed">
+      <segment state="final">
+        <source>%1$s%% used</source>
+        <target>已使用 %1$s%%</target>
+      </segment>
+    </unit>
+    <unit id="caseStudies.logoAlt">
+      <segment state="final">
+        <source>Company logo</source>
+        <target>公司标志</target>
+      </segment>
+    </unit>
+    <unit id="marquee.aria">
+      <segment state="final">
+        <source>Marquee</source>
+        <target>滚动字幕</target>
+      </segment>
+    </unit>
+    <unit id="orbitingCircles.aria">
+      <segment state="final">
+        <source>Orbiting circles</source>
+        <target>环绕轨道</target>
+      </segment>
+    </unit>
+    <unit id="terminal.aria">
+      <segment state="final">
+        <source>Terminal</source>
+        <target>终端</target>
+      </segment>
+    </unit>
+  </file>
+</xliff>
