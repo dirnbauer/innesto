@@ -15,7 +15,7 @@ Because every graft composes Desiderio components and paints itself only from De
 
 ## Requirements
 
-- TYPO3 14.3 LTS
+- TYPO3 14.3 LTS (14.3.7 or newer)
 - PHP 8.4+ (CI runs 8.4 and 8.5)
 - Desiderio 4.3+ and Content Blocks 2.4+
 - `typo3/cms-fluid-styled-content` — Desiderio's site set depends on it

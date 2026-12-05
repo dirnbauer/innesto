@@ -11,7 +11,7 @@ Installation
 Requirements
 ============
 
-*   TYPO3 14.3 LTS
+*   TYPO3 14.3 LTS, 14.3.7 or newer
 *   PHP 8.4 or newer
 *   :composer:`friendsoftypo3/content-blocks` 2.4 or newer
 *   `webconsulting/desiderio <https://github.com/dirnbauer/desiderio>`__
@@ -24,13 +24,18 @@ Requirements
 Install with Composer
 =====================
 
-Desiderio is distributed through GitHub rather than Packagist, so the
-repository declaration is part of the package:
+Innesto, Desiderio and Visual Editor Enhancements are distributed through
+GitHub rather than Packagist. Composer does not inherit repositories from
+dependencies, so register all three in the consuming project:
 
 ..  code-block:: bash
 
-    composer require webconsulting/innesto
+    composer config repositories.desiderio vcs https://github.com/dirnbauer/desiderio.git
+    composer config repositories.visual-editor-enhancements vcs https://github.com/dirnbauer/typo3-visual-editor-enhancements.git
+    composer config repositories.innesto vcs https://github.com/dirnbauer/innesto.git
+    composer require webconsulting/innesto:^2.3
     vendor/bin/typo3 extension:setup
+    vendor/bin/typo3 cache:flush
 
 ..  _installation-site-set:
 
