@@ -12,11 +12,11 @@
             <f:fragment name="heading"><f:if condition="{data.header}">{data -> f:render.text(field: 'header')}</f:if></f:fragment>
         </d:molecule.sectionIntro>
 
-        <dl class="innesto-stats-badges">
+        <ul class="innesto-stats-badges" role="list">
             <f:for each="{data.stats_badges_items}" as="entry">
-                <div class="innesto-stats-badges__card">
+                <li class="innesto-stats-badges__card">
                     <div class="innesto-stats-badges__row">
-                        <dt class="innesto-stats-badges__title">{entry.title}</dt>
+                        <p class="innesto-stats-badges__title">{entry.title}</p>
                         <f:if condition="{entry.badge_text}">
                             <span class="innesto-stats-badges__badge {f:if(condition: '{entry.badge_tone} == \'down\'', then: 'innesto-stats-badges__badge--down', else: 'innesto-stats-badges__badge--up')}">
                                 <f:if condition="{entry.badge_tone} == 'down'">
@@ -33,10 +33,10 @@
                             </span>
                         </f:if>
                     </div>
-                    <dd class="innesto-stats-badges__value">{entry.value}</dd>
-                </div>
+                    <p class="innesto-stats-badges__value">{entry.value}</p>
+                </li>
             </f:for>
-        </dl>
+        </ul>
     </d:layout.container>
 </d:layout.section>
 

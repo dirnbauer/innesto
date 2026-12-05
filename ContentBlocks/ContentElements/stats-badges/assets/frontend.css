@@ -11,6 +11,8 @@
 
 .innesto-stats-badges {
     margin: 0;
+    padding: 0;
+    list-style: none;
     display: grid;
     grid-template-columns: 1fr;
     gap: 1.5rem;

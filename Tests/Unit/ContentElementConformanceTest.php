@@ -22,6 +22,9 @@ use PHPUnit\Framework\TestCase;
  *  I5 headings come from the typography atom, never from a hand-written <hN>
  *  I6 icons come from the icon atom; the only inline <svg> a graft may keep
  *     is a data graphic (a progress ring or donut, marked by `pathLength`)
+ *  I7 a definition list holds only dt/dd, directly or in one wrapping div
+ *     per group; a card that needs more structure is a list of items
+ *     (axe definition-list and dlitem)
  *
  * Parsing is not asserted here but in
  * Tests/Functional/Templates/ShippedTemplatesLintTest, which runs
@@ -135,6 +138,65 @@ final class ContentElementConformanceTest extends TestCase
             }
         }
         self::assertSame([], $violations);
+    }
+
+    #[Test]
+    public function i7DefinitionListsHoldOnlyTermsAndDescriptions(): void
+    {
+        $violations = [];
+        foreach ($this->frontendTemplates() as $path => $source) {
+            foreach ($this->definitionListViolations($source) as $violation) {
+                $violations[] = $path . ' [I7] ' . $violation;
+            }
+        }
+        self::assertSame([], $violations);
+    }
+
+    /**
+     * Walks the HTML tags of a template (Fluid and component tags are
+     * transparent, as they render no element of their own around their
+     * children) and reports dt/dd outside a dl group, and anything else
+     * than dt/dd inside one.
+     *
+     * @return list<string>
+     */
+    private function definitionListViolations(string $source): array
+    {
+        $violations = [];
+        $stack = [];
+        if (preg_match_all('#<(/?)([a-zA-Z][a-zA-Z0-9]*)(?![:.a-zA-Z0-9])([^>]*?)(/?)>#', $source, $tags, PREG_SET_ORDER) < 1) {
+            return [];
+        }
+        $void = ['area', 'br', 'col', 'embed', 'hr', 'img', 'input', 'link', 'meta', 'source', 'track', 'wbr', 'path', 'circle', 'rect', 'line', 'polyline', 'polygon', 'stop'];
+        foreach ($tags as $tag) {
+            $name = strtolower($tag[2]);
+            if ($name === 'html') {
+                continue;
+            }
+            if ($tag[1] === '/') {
+                $index = array_search($name, array_reverse($stack, true), true);
+                if ($index !== false) {
+                    $stack = array_slice($stack, 0, (int)$index);
+                }
+                continue;
+            }
+            $parent = $stack === [] ? null : $stack[array_key_last($stack)];
+            $grandParent = count($stack) > 1 ? $stack[count($stack) - 2] : null;
+            if ($name === 'dt' || $name === 'dd') {
+                if ($parent !== 'dl' && !($parent === 'div' && $grandParent === 'dl')) {
+                    $violations[] = sprintf('<%s> inside <%s>, not in a <dl> group', $name, (string)$parent);
+                }
+            } elseif ($parent === 'dl' && $name !== 'div') {
+                $violations[] = sprintf('<%s> directly inside a <dl>', $name);
+            } elseif ($parent === 'div' && $grandParent === 'dl') {
+                $violations[] = sprintf('<%s> inside a <dl> group; only <dt> and <dd> belong there', $name);
+            }
+            if ($tag[4] !== '/' && !in_array($name, $void, true)) {
+                $stack[] = $name;
+            }
+        }
+
+        return $violations;
     }
 
     /**
