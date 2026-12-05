@@ -13,7 +13,7 @@ use Webconsulting\Innesto\Tests\Fixtures\RejectDemoWrite;
 
 final class SeedDemoRecordsTest extends FunctionalTestCase
 {
-    protected array $coreExtensionsToLoad = ['fluid_styled_content', 'form', 'workspaces'];
+    protected array $coreExtensionsToLoad = ['fluid_styled_content', 'form', 'rte_ckeditor', 'workspaces'];
     protected array $testExtensionsToLoad = [
         'friendsoftypo3/content-blocks',
         'praetorius/vite-asset-collector',
