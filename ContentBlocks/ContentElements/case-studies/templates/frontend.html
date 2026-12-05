@@ -1,0 +1,61 @@
+<html xmlns:f="http://typo3.org/ns/TYPO3/CMS/Fluid/ViewHelpers"
+      xmlns:cb="http://typo3.org/ns/TYPO3/CMS/ContentBlocks/ViewHelpers"
+      xmlns:d="http://typo3.org/ns/Webconsulting/Desiderio/Components/ComponentCollection"
+      data-namespace-typo3-fluid="true">
+
+<f:asset.css identifier="innesto-case-studies" href="{cb:assetPath()}/frontend.css"/>
+
+<d:layout.section frame="{data.frame_class}" spaceBefore="{data.space_before_class}" spaceAfter="{data.space_after_class}" class="innesto-case-studies-section">
+    <d:layout.container>
+        <f:variable name="logoAltLabel"><f:translate key="LLL:EXT:innesto/Resources/Private/Language/labels.xlf:caseStudies.logoAlt"/></f:variable>
+        <d:molecule.sectionIntro align="start">
+            <f:fragment name="eyebrow"><f:if condition="{data.eyebrow}">{data -> f:render.text(field: 'eyebrow')}</f:if></f:fragment>
+            <f:fragment name="heading"><f:if condition="{data.header}">{data -> f:render.text(field: 'header')}</f:if></f:fragment>
+        </d:molecule.sectionIntro>
+
+        <f:if condition="{data.case_studies_items}">
+            <ul class="innesto-case-studies" role="list">
+                <f:for each="{data.case_studies_items}" as="study">
+                    <li class="innesto-case-studies__item">
+                        <d:molecule.card tag="figure" class="innesto-case-studies__card">
+                            <blockquote class="innesto-case-studies__quote">
+                                <p>{study.quote}</p>
+                            </blockquote>
+
+                            <f:if condition="{study.metrics}">
+                                <ul class="innesto-case-studies__metrics" role="list">
+                                    <f:for each="{study.metrics}" as="metric">
+                                        <li class="innesto-case-studies__metric">
+                                            <p class="innesto-case-studies__metric-value">{metric.value}</p>
+                                            <p class="innesto-case-studies__metric-title">{metric.title}</p>
+                                            <f:if condition="{metric.description}">
+                                                <p class="innesto-case-studies__metric-description">{metric.description}</p>
+                                            </f:if>
+                                        </li>
+                                    </f:for>
+                                </ul>
+                            </f:if>
+
+                            <figcaption class="innesto-case-studies__person">
+                                <f:for each="{study.image}" as="fileReference">
+                                    <d:atom.avatar src="{f:uri.image(image: fileReference, width: '112c', height: '112c')}" alt="" size="lg" class="innesto-case-studies__avatar"/>
+                                </f:for>
+                                <span class="innesto-case-studies__who">
+                                    <span class="innesto-case-studies__name">{study.author_name}</span>
+                                    <f:if condition="{study.author_role}">
+                                        <span class="innesto-case-studies__role">{study.author_role}</span>
+                                    </f:if>
+                                </span>
+                                <f:for each="{study.logo}" as="fileReference">
+                                    <f:image image="{fileReference}" maxWidth="240" alt="{f:if(condition: fileReference.alternative, then: fileReference.alternative, else: logoAltLabel)}" class="innesto-case-studies__logo" loading="lazy" decoding="async"/>
+                                </f:for>
+                            </figcaption>
+                        </d:molecule.card>
+                    </li>
+                </f:for>
+            </ul>
+        </f:if>
+    </d:layout.container>
+</d:layout.section>
+
+</html>

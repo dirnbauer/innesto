@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## 2.3.5 — 2026-12-05
 
+### Changed
+
+- Case Studies (`innesto/case-studies`) has a new design of Innesto's own: a grid of cards, each a figure with the quote, up to three results and the person with their company logo, built from Desiderio's card and avatar. Until 2.3.4 the element was grafted from the shadcnblocks.com block `case-studies2`. Shadcnblocks.com offers its free blocks under terms that allow installing a block into your own site but not redistributing it in a component package, so the graft could not ship. Template and stylesheet are rewritten, and the upstream source `sources/case-studies2.tsx` is removed. Fields, collection tables and the type name `innesto_casestudies` are unchanged, so existing records keep their content.
+
 ### Fixed
 
 - Stats with Area Chart, Stats with Badges and Stats with Circular Progress render their cards as a list (`ul`/`li`, label and value as `p`). Their `dl` held `dt`/`dd` inside wrapper `div`s and, in the circular one, the progress ring, which assistive technology cannot read as term and description (axe `definition-list` and `dlitem` on the Innesto demo page). Conformance rule I7 keeps every definition list to `dt`/`dd` groups.

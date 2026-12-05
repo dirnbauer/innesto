@@ -1,7 +1,7 @@
 name: innesto/case-studies
 typeName: innesto_casestudies
 title: 'Case Studies'
-description: 'Case studies pairing a customer quote, portrait and company logo with key performance metrics — grafted from the shadcnblocks case-studies2 registry component.'
+description: 'Case studies as cards: a customer quote, up to three results and the person with their company logo. Written for Innesto on Desiderio components.'
 group: case-studies
 keywords:
   - 'case studies'

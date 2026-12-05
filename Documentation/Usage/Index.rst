@@ -14,7 +14,7 @@ Grafting a component
 ..  code-block:: bash
 
     vendor/bin/typo3 innesto:add magicui/marquee --key partner-marquee
-    vendor/bin/typo3 innesto:add @shadcnblocks/case-studies2 --key customer-stories
+    vendor/bin/typo3 innesto:add shadcn/card --key info-card
     vendor/bin/typo3 innesto:add blocks/stats-09 --key project-progress
     vendor/bin/typo3 innesto:add https://example.com/r/component.json --key custom-card
 
@@ -43,6 +43,12 @@ command refuses to overwrite them.
 shorthands; a leading ``@`` is optional. Any other registry needs a
 complete item JSON URL. Registry dependencies are reported for manual
 review and never downloaded recursively.
+
+A grafted item keeps its upstream licence. Magic UI, blocks.so and shadcn
+publish their components under MIT. Shadcnblocks.com free blocks are not
+open source: their terms allow installing a block into your own site, not
+redistributing it in a package. Innesto therefore ships no shadcnblocks
+item.
 
 The command writes:
 

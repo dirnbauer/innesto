@@ -1,8 +1,8 @@
 # Third-party notices
 
 `webconsulting/innesto` is licensed GPL-2.0-or-later (see `LICENSE`), copyright
-webconsulting GmbH. Each finished graft in `ContentBlocks/ContentElements/` is a TYPO3 Content
-Block rebuilt from a component that someone else published in a shadcn registry. The original
+webconsulting GmbH. Eighteen of the elements in `ContentBlocks/ContentElements/` are TYPO3 Content
+Blocks, each rebuilt from a component that someone else published in a shadcn registry. The original
 React source is kept in the element's `sources/` directory, and the Fluid template, CSS and
 JavaScript are translations of it. The material keeps its original licence. Each notice
 travels with the package.
@@ -11,19 +11,16 @@ travels with the package.
 |---|---|---|---|---|
 | [Magic UI: marquee, orbiting circles, terminal](#magicui) | [magicuidesign/magicui](https://github.com/magicuidesign/magicui), registry `magicui.design/r/` | fetched 2026-06-10/11, no commit recorded | MIT | `ContentBlocks/ContentElements/{marquee,orbiting-circles,terminal}/` |
 | [blocks.so stats family (15 elements)](#blocks-so) | [ephraimduncan/blocks](https://github.com/ephraimduncan/blocks), registry `blocks.so/r/` | fetched 2026-06-10/11, no commit recorded | MIT | `ContentBlocks/ContentElements/stats-*/` |
-| [shadcnblocks: case-studies2](#shadcnblocks) | registry `shadcnblocks.com/r/` | fetched 2026-06-11 | **Shadcnblocks.com Terms & Conditions (not an open licence)** | `ContentBlocks/ContentElements/case-studies/` |
 
 ## Compatibility with GPL-2.0-or-later
 
 - The Magic UI and blocks.so grafts are MIT-licensed and may be distributed with
   GPL-2.0-or-later code.
-- **`case-studies2` is not open source.** Shadcnblocks.com offers its free blocks under its
-  Terms & Conditions (<https://www.shadcnblocks.com/terms>), whose permission covers installing
-  a block into an end product. The terms forbid republishing free blocks as a library, kit,
-  template or catalog, and treat a reworked copy as a derivative. A component package that
-  ships the block to everyone who installs it is not covered, and the terms cannot be
-  reconciled with the GPL. This element is listed for the owner in the licence report; it has
-  not been removed.
+- `innesto/case-studies` is not third-party material. Up to 2.3.4 it was grafted from the
+  shadcnblocks.com block `case-studies2`, whose terms do not allow redistribution in a
+  component package. 2.3.5 replaced its template and stylesheet with Innesto's own design
+  and removed the upstream source. The content model (fields and collection tables) is
+  Innesto's own and is unchanged.
 
 <a id="magicui"></a>
 
@@ -108,14 +105,3 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
-
-<a id="shadcnblocks"></a>
-
-## shadcnblocks: case-studies2
-
-- Source: registry item `case-studies2` ("Case Studies 2 - Case studies with quotes and
-  metrics") from `https://shadcnblocks.com/r/case-studies2`; the registry item names
-  <https://www.shadcnblocks.com/license> as its licence
-- Licence: Shadcnblocks.com Terms & Conditions for free blocks; copyright Shadcnblocks.com
-- Used in: `ContentBlocks/ContentElements/case-studies/` (original source in
-  `sources/case-studies2.tsx`)

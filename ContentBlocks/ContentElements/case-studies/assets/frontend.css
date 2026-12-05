@@ -1,0 +1,99 @@
+/*
+ * Case studies: one card per customer, in a grid that fills the row. Each card is a
+ * figure: the quote, the customer's results as a short list, and the person and company
+ * as its caption. Written for Innesto on Desiderio's card, avatar and shadcn tokens.
+ */
+
+.innesto-case-studies {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 21rem), 1fr));
+    gap: 1.5rem;
+    margin: 2rem 0 0;
+    padding: 0;
+    list-style: none;
+}
+
+.innesto-case-studies__item {
+    display: flex;
+}
+
+.innesto-case-studies__card {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    gap: 1.5rem;
+    margin: 0;
+    padding: 1.75rem;
+}
+
+.innesto-case-studies__quote {
+    margin: 0;
+    padding-left: 1rem;
+    border-left: 3px solid var(--primary);
+}
+.innesto-case-studies__quote p {
+    margin: 0;
+    font-size: 1.0625rem;
+    line-height: 1.6;
+    color: var(--foreground);
+}
+
+.innesto-case-studies__metrics {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(7rem, 1fr));
+    gap: 1rem;
+    margin: 0;
+    padding: 1rem;
+    list-style: none;
+    border-radius: var(--radius, 0.625rem);
+    background: var(--muted);
+}
+.innesto-case-studies__metric p {
+    margin: 0;
+}
+.innesto-case-studies__metric-value {
+    font-size: 1.625rem;
+    font-weight: 600;
+    line-height: 1.15;
+    font-variant-numeric: tabular-nums;
+    color: var(--foreground);
+}
+.innesto-case-studies__metric-title {
+    margin-top: 0.25rem;
+    font-size: 0.875rem;
+    font-weight: 500;
+    color: var(--foreground);
+}
+.innesto-case-studies__metric-description {
+    margin-top: 0.125rem;
+    font-size: 0.8125rem;
+    line-height: 1.4;
+    color: var(--muted-foreground);
+}
+
+.innesto-case-studies__person {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.75rem;
+    margin-top: auto;
+    padding-top: 1.25rem;
+    border-top: 1px solid var(--border);
+}
+.innesto-case-studies__who {
+    display: flex;
+    flex: 1 1 10rem;
+    flex-direction: column;
+}
+.innesto-case-studies__name {
+    font-weight: 600;
+    color: var(--foreground);
+}
+.innesto-case-studies__role {
+    font-size: 0.875rem;
+    color: var(--muted-foreground);
+}
+.innesto-case-studies__logo {
+    max-height: 1.75rem;
+    width: auto;
+}

@@ -9,7 +9,7 @@
 
 *Innesto* is Italian for a graft. It grafts [shadcn/ui](https://ui.shadcn.com) registry components onto TYPO3 as editor-managed Content Blocks styled by [Desiderio](https://github.com/dirnbauer/desiderio): one command fetches a registry item, converts its CSS to Desiderio's semantic tokens and scaffolds a complete content element; a finishing pass turns the React markup into Fluid that composes Desiderio components.
 
-Nineteen finished grafts ship with it — marquee, orbiting circles, terminal, case studies and the complete 15-element [blocks.so stats family](https://blocks.so/stats). The frontend is Fluid 5, CSS and SVG; only the area chart needs a small JavaScript renderer. The upstream TSX stays in `sources/` for provenance: there is no React runtime and no frontend build step.
+Nineteen finished elements ship with it: eighteen grafts (marquee, orbiting circles, terminal and the complete 15-element [blocks.so stats family](https://blocks.so/stats)) and a case studies element of Innesto's own design. The frontend is Fluid 5, CSS and SVG; only the area chart needs a small JavaScript renderer. The upstream TSX stays in `sources/` for provenance: there is no React runtime and no frontend build step.
 
 Because every graft composes Desiderio components and paints itself only from Desiderio tokens, it follows every preset and dark mode without knowing they exist. Three test layers hold it to that contract: a composition test (which components a template may use), a package test (metadata, collection tables, token-only styling, demo data) and Desiderio's own Fluid 5 linter.
 

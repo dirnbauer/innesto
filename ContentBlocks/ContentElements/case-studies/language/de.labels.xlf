@@ -9,8 +9,8 @@
     </unit>
     <unit id="description">
       <segment state="final">
-        <source>Case studies pairing a customer quote, portrait and company logo with key performance metrics — grafted from the shadcnblocks case-studies2 registry component.</source>
-        <target>Fallstudien, die ein Kundenzitat, Porträt und Firmenlogo mit zentralen Leistungskennzahlen verbinden — übernommen aus der Registry-Komponente shadcnblocks case-studies2.</target>
+        <source>Case studies as cards: a customer quote, up to three results and the person with their company logo. Written for Innesto on Desiderio components.</source>
+        <target>Fallstudien als Karten: ein Kundenzitat, bis zu drei Ergebnisse und die Person mit ihrem Firmenlogo. Für Innesto aus Desiderio-Komponenten geschrieben.</target>
       </segment>
     </unit>
   </file>

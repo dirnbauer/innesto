@@ -54,7 +54,7 @@ Nineteen elements, all of them finished:
         -   Staggered CSS orbits, no JavaScript
 
     *   -   ``innesto/case-studies``
-        -   shadcnblocks case-studies2
+        -   Innesto's own design (2.3.5 replaced a shadcnblocks graft)
         -   Nested Collections and File fields
 
     *   -   ``innesto/terminal``
