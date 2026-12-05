@@ -5,6 +5,19 @@ All notable changes to this project are documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## 2.3.5 — 2026-12-05
+
+### Fixed
+
+- Stats with Area Chart, Stats with Badges and Stats with Circular Progress render their cards as a list (`ul`/`li`, label and value as `p`). Their `dl` held `dt`/`dd` inside wrapper `div`s and, in the circular one, the progress ring, which assistive technology cannot read as term and description (axe `definition-list` and `dlitem` on the Innesto demo page). Conformance rule I7 keeps every definition list to `dt`/`dd` groups.
+- The status and usage labels (Critical, Observe, Within target, "%1$s of %2$s", "%1$s%% used", the logo and region names) in German, Chinese and Hungarian; they were English on every translated page. Element titles and descriptions in German for the backend.
+- The installation manual registers the three GitHub repositories before `composer require`: Composer does not inherit them, so the bare line did not resolve. README and manual name TYPO3 14.3.7 as the minimum, as `composer.json` does.
+- The functional tests load `rte_ckeditor`, which Visual Editor 1.12 requires; without it the test framework refused to set up.
+
+### Added
+
+- `LICENSE` with the text of the GPL version 2.
+
 ## 2.3.4 — 2026-10-24
 
 ### Changed
