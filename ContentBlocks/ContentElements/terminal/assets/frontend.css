@@ -50,7 +50,7 @@
 .innesto-terminal__code {
     display: grid;
     gap: 0.4rem;
-    overflow-x: auto;
+    grid-template-columns: minmax(0, 1fr);
     font-family: var(--font-mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace);
     font-size: var(--d-text-sm, 0.875rem);
     line-height: 1.6;
@@ -59,12 +59,18 @@
 .innesto-terminal__line {
     display: block;
     white-space: pre-wrap;
-    word-break: break-word;
+    overflow-wrap: anywhere;
 }
-.innesto-terminal__line--command { color: var(--card-foreground); white-space: pre; }
+/* Wrap a long command inside its column, keeping the prompt on its first line. */
+.innesto-terminal__line--command {
+    display: flex;
+    align-items: flex-start;
+    color: var(--card-foreground);
+}
+.innesto-terminal__line--command .innesto-terminal__text { min-inline-size: 0; }
 .innesto-terminal__line--output  { color: var(--muted-foreground); }
 .innesto-terminal__line--success { color: var(--primary); }
-.innesto-terminal__line--muted   { color: color-mix(in oklch, var(--muted-foreground) 65%, transparent); }
+.innesto-terminal__line--muted   { color: var(--muted-foreground); }
 
 .innesto-terminal__prompt {
     color: var(--primary);
@@ -74,15 +80,15 @@
 .innesto-terminal__text { display: inline-block; }
 
 /* Animated state -------------------------------------------------------- */
-.innesto-terminal:not(.innesto-terminal--static) .innesto-terminal__line {
+.innesto-terminal:where(:not(.innesto-terminal--static)) .innesto-terminal__line {
     opacity: 0;
     animation: innesto-terminal-reveal 0.32s ease forwards;
     animation-delay: calc(var(--index, 0) * var(--innesto-terminal-step));
 }
 /* Command lines type out: clip the inner text left-to-right in steps. */
-.innesto-terminal:not(.innesto-terminal--static) .innesto-terminal__line--command .innesto-terminal__text {
+.innesto-terminal:where(:not(.innesto-terminal--static)) .innesto-terminal__line--command .innesto-terminal__text {
     overflow: hidden;
-    white-space: pre;
+    white-space: pre-wrap;
     clip-path: inset(0 100% 0 0);
     animation: innesto-terminal-type var(--innesto-terminal-type) steps(24, jump-none) forwards;
     animation-delay: calc(var(--index, 0) * var(--innesto-terminal-step));
@@ -100,7 +106,7 @@
     animation: innesto-terminal-blink 1.1s infinite;
 }
 /* While animating, the cursor stays hidden until the sequence has played. */
-.innesto-terminal:not(.innesto-terminal--static) .innesto-terminal__code .innesto-terminal__line:last-child::after {
+.innesto-terminal:where(:not(.innesto-terminal--static)) .innesto-terminal__code .innesto-terminal__line:last-child::after {
     opacity: 0;
     animation: innesto-terminal-blink 1.1s infinite;
     animation-delay: calc((var(--total, 1) + 0.3) * var(--innesto-terminal-step));
