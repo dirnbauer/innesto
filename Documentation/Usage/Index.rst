@@ -119,13 +119,14 @@ Activating a new element
 ..  code-block:: bash
 
     composer ci:tests:unit
-    vendor/bin/typo3 extension:setup
     vendor/bin/typo3 cache:flush
+    vendor/bin/typo3 extension:setup
 
 The unit suite is the finishing checklist: it holds the new element to
-the same package and composition contract as the shipped ones. Schema
-setup is needed whenever a block gains database fields or Collection
-tables. Then inspect the wizard, the edit form, the backend preview and
+the same package and composition contract as the shipped ones. Flush the
+caches before the schema setup: until then TYPO3 does not know the new
+block, so ``extension:setup`` would not create its tables. Schema setup
+is needed whenever a block gains database fields or Collection tables. Then inspect the wizard, the edit form, the backend preview and
 the frontend.
 
 ..  _usage-seed:

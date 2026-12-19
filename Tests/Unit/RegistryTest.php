@@ -148,6 +148,20 @@ final class RegistryTest extends TestCase
         self::assertSame($config, Yaml::parseFile($path));
     }
 
+    public function testRegistrationKeepsCommentsQuotesAndOrderOfTheSetConfig(): void
+    {
+        $original = "name: webconsulting/innesto\nlabel: 'Innesto'\ndependencies:\n  - webconsulting/desiderio\n"
+            . "# Sites only show blocks listed here.\noptionalDependencies:\n  - innesto/marquee\n  - innesto/terminal\n"
+            . "settings:\n  innesto:\n    enabled: true\n";
+        $path = $this->directory . '/config.yaml';
+        file_put_contents($path, $original);
+        self::assertTrue(new SetRegistrar()->register($path, 'innesto/feature-bento'));
+        self::assertSame(
+            str_replace("  - innesto/terminal\n", "  - innesto/terminal\n  - innesto/feature-bento\n", $original),
+            file_get_contents($path)
+        );
+    }
+
     /**
      * @return list<array{string}>
      */

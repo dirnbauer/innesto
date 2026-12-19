@@ -90,11 +90,13 @@ final class AddRegistryItemCommand extends Command
         $this->registerInSiteSet($io, 'innesto/' . $elementKey, $input->getOption('target') === null);
 
         $elementDir = rtrim($target, '/') . '/' . $elementKey;
+        // Flush first: until the caches are flushed TYPO3 does not know the new block,
+        // so extension:setup would not create its tables and innesto:seed would fail.
         if (!$input->getOption('ai')) {
             $io->text([
                 'Next steps:',
                 '  1. In ' . $elementDir . ': claude -p "$(cat ' . ElementScaffolder::PROMPT_FILE . ')" --permission-mode acceptEdits',
-                '  2. Review the result, then from the project root: vendor/bin/typo3 extension:setup && vendor/bin/typo3 cache:flush',
+                '  2. Review the result, then from the project root: vendor/bin/typo3 cache:flush && vendor/bin/typo3 extension:setup',
             ]);
             return Command::SUCCESS;
         }
@@ -153,7 +155,7 @@ final class AddRegistryItemCommand extends Command
             $io->error('Finishing pass failed (exit ' . $process->getExitCode() . '). The scaffold is intact; rerun manually with ' . ElementScaffolder::PROMPT_FILE . '.');
             return Command::FAILURE;
         }
-        $io->success('Finishing pass complete. Review the element, then from the project root run vendor/bin/typo3 extension:setup && vendor/bin/typo3 cache:flush.');
+        $io->success('Finishing pass complete. Review the element, then from the project root run vendor/bin/typo3 cache:flush && vendor/bin/typo3 extension:setup.');
         return Command::SUCCESS;
     }
 }
