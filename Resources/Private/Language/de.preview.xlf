@@ -88,7 +88,7 @@
     <unit id="statCards">
       <segment>
         <source>Stat cards</source>
-        <target>Kennzahlkarten</target>
+        <target>Kennzahlen-Karten</target>
       </segment>
     </unit>
     <unit id="metrics">

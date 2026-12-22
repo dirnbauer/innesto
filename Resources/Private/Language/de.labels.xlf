@@ -64,7 +64,7 @@
     <unit id="usage.percentUsed">
       <segment state="final">
         <source>%1$s%% used</source>
-        <target>%1$s%% genutzt</target>
+        <target>%1$s %% genutzt</target>
       </segment>
     </unit>
     <unit id="caseStudies.logoAlt">
@@ -82,7 +82,7 @@
     <unit id="orbitingCircles.aria">
       <segment state="final">
         <source>Orbiting circles</source>
-        <target>Kreisende Orbits</target>
+        <target>Kreisende Elemente</target>
       </segment>
     </unit>
     <unit id="terminal.aria">
