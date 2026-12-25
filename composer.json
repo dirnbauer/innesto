@@ -29,6 +29,10 @@
     "require": {
         "php": "^8.4",
         "friendsoftypo3/content-blocks": "^2.4",
+        "symfony/console": "^7.4 || ^8.0",
+        "symfony/filesystem": "^7.4 || ^8.0",
+        "symfony/process": "^7.4 || ^8.0",
+        "symfony/yaml": "^7.4 || ^8.0",
         "typo3/cms-core": "^14.3.7",
         "typo3/cms-fluid-styled-content": "^14.3.7",
         "webconsulting/desiderio": "^4.3"
@@ -78,9 +82,9 @@
         "typo3/cms": {
             "web-dir": ".Build/public",
             "extension-key": "innesto",
-            "version": "2.3.8",
+            "version": "2.3.9",
             "Package": {
-                "providesPackages": []
+                "providesPackages": {}
             }
         }
     },

@@ -4,6 +4,7 @@ declare(strict_types=1);
 
 namespace Webconsulting\Innesto\Tests\Unit;
 
+use Composer\InstalledVersions;
 use PHPUnit\Framework\Attributes\Test;
 use PHPUnit\Framework\TestCase;
 
@@ -35,8 +36,6 @@ final class ContentElementConformanceTest extends TestCase
 {
     private const string ROOT = __DIR__ . '/../..';
 
-    private const string DESIDERIO_COMPONENTS = self::ROOT . '/vendor/webconsulting/desiderio/Resources/Private/Components';
-
     private const string NAMESPACE_URI = 'http://typo3.org/ns/Webconsulting/Desiderio/Components/ComponentCollection';
 
     #[Test]
@@ -60,8 +59,9 @@ final class ContentElementConformanceTest extends TestCase
     #[Test]
     public function i2EveryReferencedComponentExistsInTheInstalledCollection(): void
     {
+        $desiderioComponents = self::desiderioComponentsPath();
         self::assertDirectoryExists(
-            self::DESIDERIO_COMPONENTS,
+            $desiderioComponents,
             'Desiderio 4.1+ keeps its component collection in Resources/Private/Components',
         );
 
@@ -69,13 +69,25 @@ final class ContentElementConformanceTest extends TestCase
         foreach ($this->allTemplates() as $path => $source) {
             foreach ($this->referencedComponents($source) as $component) {
                 [$layer, $name] = $component;
-                $file = sprintf('%s/%s/%s/%s.fluid.html', self::DESIDERIO_COMPONENTS, $layer, $name, $name);
+                $file = sprintf('%s/%s/%s/%s.fluid.html', $desiderioComponents, $layer, $name, $name);
                 if (!is_file($file)) {
                     $violations[] = sprintf('%s [I2] d:%s.%s does not exist in Desiderio', $path, lcfirst($layer), lcfirst($name));
                 }
             }
         }
         self::assertSame([], $violations);
+    }
+
+    private static function desiderioComponentsPath(): string
+    {
+        if (InstalledVersions::isInstalled('webconsulting/desiderio')) {
+            $installPath = InstalledVersions::getInstallPath('webconsulting/desiderio');
+            if ($installPath !== null) {
+                return rtrim($installPath, '/') . '/Resources/Private/Components';
+            }
+        }
+
+        return self::ROOT . '/vendor/webconsulting/desiderio/Resources/Private/Components';
     }
 
     #[Test]

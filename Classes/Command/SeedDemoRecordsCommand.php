@@ -164,7 +164,7 @@ final class SeedDemoRecordsCommand extends Command
     /** @return array<string, mixed> */
     private function loadFixture(string $directory): array
     {
-        $path = $directory . (is_file($directory . '/fixture.json') ? '/fixture.json' : '/library.json');
+        $path = $directory . '/library.json';
         $fixture = is_file($path) ? json_decode((string)file_get_contents($path), true, 512, JSON_THROW_ON_ERROR) : [];
         if (!is_array($fixture) || ($fixture !== [] && array_is_list($fixture))) {
             throw new \UnexpectedValueException('Demo fixture must be a JSON object: ' . $path);

@@ -146,7 +146,7 @@ idempotent. :bash:`--force` replaces every record of each selected CType
 on that page, collection children included — use it only for demo content
 you mean to replace. Everything else on the page is left alone.
 
-:file:`fixture.json` overrides :file:`library.json` when present. Missing
+Demo values are read from :file:`library.json`. Missing
 values fall back to TYPO3's field defaults rather than invented
 placeholders, and File fields stay empty; fill those in the backend.
 
